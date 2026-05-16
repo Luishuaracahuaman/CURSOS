@@ -1,0 +1,20 @@
+
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+
+  name: LuisHuaraca-config
+
+  namespace: LuisHuaraca
+
+  Labels:
+    app: web01
+    owner: isaelfatama
+type: Opaque
+
+data:
+
+  usuario: [EMAIL_ADDRESS]
+
+  clave: [PASSWORD]

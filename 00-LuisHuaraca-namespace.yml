@@ -1,0 +1,21 @@
+# NAMESPACE
+
+Lugar de trabajo, en el cual se puede trabajar
+
+de kubernetes.
+
+apiVersion: v1
+
+kind: · Namespace
+
+metadata:
+
+name: isaelfatama
+
+Labels:
+
+environment: clase
+
+.... managed-by: kubectl
+
+curso: kubernetes-basico

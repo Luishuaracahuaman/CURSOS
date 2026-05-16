@@ -1,0 +1,14 @@
+
+
+apiVersion apps/v1
+kind: Deployment
+metadata:
+  name: LuisHuaraca-nginx
+  namespace: LuisHuaraca
+  Labels:
+    app: LuisHuaraca-nginx
+
+  apec:
+
+  replicar  
+    
